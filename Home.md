@@ -41,7 +41,7 @@ You wake up in an unfamiliar place.  Looking around you see a dock and a seeming
 - tackle box
 
 - 400x300 
-map of coastline with fishing village "Whisperwind Harbour" on an island, and "Jonestown" on mainland, should use browns and have a bent corner and maybe a coffee stain.
+map of coastline with fishing village "Whisperwind Harbour" on an island, and "Jonestown" on mainland, should use tans and browns and have a bent corner and maybe a coffee stain.
 
 
 ## Flow
