@@ -21,7 +21,7 @@ You wake up in an unfamiliar place.  Looking around you see a dock and a seeming
 - harpoon gun (harbor master's shed)
 - combat fog by finding a lantern (hanging in front of general store) and oil (3 places on map), matches (general store), but increases encounters with ghosties
 - notebook pages
-- the more things you collect, the thicker the gets
+- the more things you collect, the thicker the fog gets
 
 ### Needed assets: 
 
