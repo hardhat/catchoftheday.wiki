@@ -23,6 +23,27 @@ You wake up in an unfamiliar place.  Looking around you see a dock and a seeming
 - notebook pages
 - the more things you collect, the thicker the gets
 
+### Needed assets: 
+
+32x32 tiles (PNG format please, transparent background)
+- oar
+- outboard motor
+- key (for boat)
+- fuel can
+- spark plug
+- map
+- compass
+- key for harbor master's shed
+- lantern
+- lantern oil
+- box of matches
+- notebook page
+- tackle box
+
+- 400x300 
+map of coastline with fishing village "Whisperwind Harbour" on an island, and "Jonestown" on mainland, should use browns and have a bent corner and maybe a coffee stain.
+
+
 ## Flow
 
 * Player wakes up near the boat, sees it’s missing key parts.
