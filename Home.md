@@ -37,3 +37,40 @@ You wake up in an unfamiliar place.  Looking around you see a dock and a seeming
 *  One main mechanic (e.g., collect items that increase danger).
 *  One end goal (escape).
 *  Procedural fog intensity or enemy behavior based on how much you're carrying.
+
+### Quotes for Atmosphere
+Item: Lantern
+
+Quote:
+"When the light is blinding, shadows grow bold."
+(Inspired by: “When you are strong, appear weak.”)
+Item: Fuel
+
+Quote:
+"To kindle fire is to invite the wind."
+(Inspired by: “Move only if there is a real advantage to be gained.”)
+Item: Boat Keys
+
+Quote:
+"He who hastens escape may hasten his downfall."
+(Inspired by: “He will win who knows when to fight and when not to fight.”)
+Item: Map or Compass
+
+Quote:
+"Even the clearest path is lost in fog when the heart is clouded."
+(Inspired by: “Know yourself and you will win all battles.”)
+Item: Outboard Motor
+
+Quote:
+"Noise draws attention. In silence lies survival."
+(Inspired by: “All warfare is based on deception.”)
+Item: Radio or Signal Flare
+
+Quote:
+"Calling out may summon help—or worse."
+(Inspired by: “The clever combatant imposes his will on the enemy.”)
+Optional General Quote for Midpoint or Final Item:
+
+Quote:
+"Victory is not always salvation. What is won may cost more than it is worth."
+(Inspired by: “There is no instance of a country having benefited from prolonged warfare.”)
