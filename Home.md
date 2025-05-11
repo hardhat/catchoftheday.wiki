@@ -4,7 +4,7 @@
 
 ![image](https://github.com/user-attachments/assets/5d70cc5e-3d47-4d28-8a42-bd28d58f519a)
 
-Visit [TODO] page for tasks.
+Visit [TODO](https://github.com/hardhat/catchoftheday/wiki/TODO) page for tasks.
 
 *Theme*: The more you have the worse it gets.
 
